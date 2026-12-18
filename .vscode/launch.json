@@ -1,0 +1,32 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "machine_test_ID8NXT",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "machine_test_ID8NXT (iPhone 18 Pro)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "iPhone 18 Pro"
+        },
+        {
+            "name": "machine_test_ID8NXT (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "machine_test_ID8NXT (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
